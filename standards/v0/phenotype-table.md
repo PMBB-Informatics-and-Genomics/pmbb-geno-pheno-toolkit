@@ -6,7 +6,7 @@ The phenotype table holds one row per sample with the phenotypes and the covaria
 
 - Plain text, tab-separated (`.tsv`), UTF-8, one header row, one row per sample.
 - Comma-separated (`.csv`) is accepted for compatibility if the file extension is `.csv`. Pipelines detect the delimiter from the extension.
-- **Missing values:** the literal string `NA`. Empty cells are read as `NA` but writers must emit `NA`.
+- **Missing values:** an empty cell (nothing between the delimiters). Writers emit empty cells; readers also accept the literal `NA` as missing.
 - Column names are case-sensitive, contain no spaces or tabs, and are unique.
 
 ## Columns
@@ -14,10 +14,10 @@ The phenotype table holds one row per sample with the phenotypes and the covaria
 | Column | Type | Required | Description |
 |---|---|---|---|
 | `sample_id` | string | yes | Unique sample identifier, first column. Read as text. Matches the `sample_id` of the [sample sheet](sample-sheet.md) and the genotype data. |
-| binary phenotype | integer | optional | `1` = case, `0` = control, `NA` = missing or excluded. No other values. |
-| quantitative phenotype | number | optional | Decimal or scientific notation, `NA` for missing. |
-| categorical covariate | string or integer | optional | Level labels or integer codes, `NA` for missing. |
-| continuous covariate | number | optional | `NA` for missing. |
+| binary phenotype | integer | optional | `1` = case, `0` = control, empty = missing or excluded. No other values. |
+| quantitative phenotype | number | optional | Decimal or scientific notation, empty for missing. |
+| categorical covariate | string or integer | optional | Level labels or integer codes, empty for missing. |
+| continuous covariate | number | optional | Empty for missing. |
 
 Phenotype and covariate columns can appear in any order after `sample_id`.
 
@@ -27,7 +27,7 @@ Pipelines take covariate column names as parameters, so these names are conventi
 
 | Column | Type | Meaning |
 |---|---|---|
-| `sex` | integer | `1` = male, `2` = female, `NA` = unknown or not reported (PLINK convention). |
+| `sex` | integer | `1` = male, `2` = female, empty = unknown or not reported (PLINK convention). |
 | `age` | number | Age in years at the reference date of the analysis. |
 | `genotype_pc1` ... `genotype_pc10` | number | Genetic principal components. |
 
@@ -45,6 +45,6 @@ Phenotyping pipelines also write a `phenotype_manifest.tsv` that describes the c
 
 ## Rules
 
-- Never code a missing value as `-9`, `.`, empty-string-only or `0`. Use `NA`.
+- Never write a missing value as `-9`, `.`, `NA` or `0`. Leave the cell empty.
 - A binary phenotype with `0` for "not recorded" must say so in the pipeline documentation; in the table, `0` always means a confirmed control.
 - Row order is not significant. Writers sort by `sample_id`.
