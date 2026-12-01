@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "nf-toolkit run manifest v0",
+  "type": "object",
+  "required": ["pipeline", "version", "io_standard", "started", "params", "outputs"],
+  "properties": {
+    "pipeline": {"type": "string"},
+    "version": {"type": "string"},
+    "io_standard": {"const": "v0"},
+    "started": {"type": "string", "format": "date-time"},
+    "params": {"type": "object"},
+    "outputs": {"type": "array", "items": {"type": "object", "required": ["path", "format"], "properties": {
+      "path": {"type": "string"},
+      "format": {"enum": ["gwas-ssf", "phenotype-table", "sample-sheet", "tsv", "csv", "png", "html", "other"]},
+      "description": {"type": "string"}}}}
+  }
+}
