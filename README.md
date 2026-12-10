@@ -29,12 +29,6 @@ These pipelines have not moved to the current toolkit standards yet. This table 
 | Pipeline | Description | Local Cluster | AOU-tested | DNAnexus-tested | In-development |
 |----------|-------------|---------------|------------|-----------------|----------------|
 | [GWAS with PLINK 2.0](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink-2.0-gwas) | Genome-wide association studies using PLINK 2.0 | ✅ | ✅ | ❌ | ❌ |
-| [GWAS Meta-Analysis with GWAMA](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis) | Meta-analysis of GWAS results using GWAMA | ✅ | ✅ | ❌ | ❌ |
-| [ExWAS Meta-Analysis](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-exwas-meta-analysis) | Meta-analysis pipeline for ExWAS results | ✅ | ✅ | ❌ | ❌ |
-| [PRS-CSx for Multi-Ancestry PRS Development](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx) | Multi-ancestry polygenic risk score development | ✅ | ✅ | ❌ | ❌ |
-| [Compute PGS with Plink 2.0 Score](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-score) | Computing polygenic scores using Plink score Function | ✅ | ✅ | ❌ | ❌ |
-| [PLINK Clump](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink-clump) | Finding variants that belong to a GWAS signal via LD-based variant clumping | ✅ | ✅ | ❌ | ❌ |
-| [VEP Annotation Pipeline](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-vep) | Variant Effect Predictor nextflow pipeline with chunking | ✅ | ❌ | ❌ | ✅ |
 | MetaXcan Pipelines | Gene-based association testing pipelines | ❌ | ❌ | ❌ | ✅ |
 | LDSC Genetic Correlation | Genetic correlation analysis using LDSC | ❌ | ❌ | ❌ | ✅ |
 | LDSC Heritability Estimation | SNP-based heritability estimation | ❌ | ❌ | ❌ | ✅ |
