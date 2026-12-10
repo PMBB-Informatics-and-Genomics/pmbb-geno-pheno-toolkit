@@ -1,5 +1,33 @@
 [
   {
+    "repo": "pmbb-nf-toolkit-exwas-meta-analysis",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-exwas-meta-analysis",
+    "display_name": "ExWAS meta-analysis",
+    "category": "meta-analysis",
+    "description": "Meta-analysis of SAIGE ExWAS gene-based (burden, SKAT, SKAT-O) and rare single-variant results across cohorts and biobanks.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-exwas-meta-analysis/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25071946",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
+    "repo": "pmbb-nf-toolkit-gwama-meta-analysis",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis",
+    "display_name": "GWAMA meta-analysis",
+    "category": "meta-analysis",
+    "description": "Fixed- and random-effects meta-analysis of GWAS summary statistics across cohorts with GWAMA.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25072035",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
     "repo": "pmbb-nf-toolkit-phenotyping",
     "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping",
     "display_name": "Phenotyping",
@@ -14,6 +42,48 @@
     ]
   },
   {
+    "repo": "pmbb-nf-toolkit-plink2-clump",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-clump",
+    "display_name": "PLINK2 Clump",
+    "category": "post-gwas",
+    "description": "LD clumping of GWAS summary statistics with PLINK 2, merged into loci, with locus plots and an optional GWAS Catalog lookup.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-clump/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25071941",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
+    "repo": "pmbb-nf-toolkit-plink2-score",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-score",
+    "display_name": "PLINK2 Score",
+    "category": "prs",
+    "description": "Applies polygenic score weights to genotyped populations with PLINK 2 --score.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-score/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25071992",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
+    "repo": "pmbb-nf-toolkit-prs-csx",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx",
+    "display_name": "PRS-CSx",
+    "category": "prs",
+    "description": "Multi-ancestry polygenic score SNP weights from GWAS summary statistics with PRS-CSx.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25071927",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
     "repo": "pmbb-nf-toolkit-saige-family",
     "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family",
     "display_name": "SAIGE family",
@@ -22,6 +92,20 @@
     "version": "v1.0.0",
     "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family/releases/tag/v1.0.0",
     "doi": "10.5281/zenodo.25069067",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
+    "repo": "pmbb-nf-toolkit-vep",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-vep",
+    "display_name": "VEP",
+    "category": "annotation",
+    "description": "Ensembl VEP 113 with plugins, run per chunk and plugin, merged per batch, plus BRaVa annotations and SAIGE group files.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-vep/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25072356",
     "ci": "success",
     "platforms_tested": [
       "local-docker"
