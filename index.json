@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "repo": "pmbb-nf-toolkit-phenotyping",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping",
+    "display_name": "Phenotyping",
+    "category": "phenotyping",
+    "description": "Builds analysis-ready quantitative, categorical and ICD-coded phenotype tables from biobank EHR extracts.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25068447",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  },
+  {
+    "repo": "pmbb-nf-toolkit-saige-family",
+    "url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family",
+    "display_name": "SAIGE family",
+    "category": "association",
+    "description": "SAIGE GWAS, SAIGE-GATE survival, ExWAS gene tests, gene and variant PheWAS, and PheWAS meta-analysis in one pipeline.",
+    "version": "v1.0.0",
+    "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family/releases/tag/v1.0.0",
+    "doi": "10.5281/zenodo.25069067",
+    "ci": "success",
+    "platforms_tested": [
+      "local-docker"
+    ]
+  }
+]
