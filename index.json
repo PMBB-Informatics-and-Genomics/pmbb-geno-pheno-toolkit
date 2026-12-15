@@ -50,7 +50,7 @@
     "version": "v1.0.0",
     "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-clump/releases/tag/v1.0.0",
     "doi": "10.5281/zenodo.25071941",
-    "ci": "success",
+    "ci": "failure",
     "platforms_tested": [
       "local-docker"
     ]
@@ -78,7 +78,7 @@
     "version": "v1.0.0",
     "release_url": "https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx/releases/tag/v1.0.0",
     "doi": "10.5281/zenodo.25071927",
-    "ci": "success",
+    "ci": "failure",
     "platforms_tested": [
       "local-docker"
     ]
